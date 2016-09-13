@@ -1,7 +1,8 @@
-# Autocomplete Textbox<br/>
+# Autocomplete Textbox
+<br/>
 
-* **[Example](https://github.com/m-wilczynski/UnityUIComponents/wiki/_new#example)**
-* **[Sample usage](https://github.com/m-wilczynski/UnityUIComponents/wiki/_new#sample-usage)**
+* **[Example](#example)**
+* **[Sample usage](#sample-usage)**
 
 <br/>
 Similiar to its web equivalents, **Autocomplete Textbox** listens to user input in `InputField` and after short delay (defined by user), queries provided source of `IAutocompleteSource<T>` with input as criteria and prints results out to UI as `AutocompleteResultListElement`.
