@@ -13,6 +13,8 @@ Unlike most of built-in Unity3D components, selected item will not only be shown
 ## Example:
 [![https://gyazo.com/66c4beeae56d77b9e0c4f658d8737167](https://i.gyazo.com/66c4beeae56d77b9e0c4f658d8737167.gif)](https://gyazo.com/66c4beeae56d77b9e0c4f658d8737167)<br/>
 
+**Live Preview:** [/examples/LivePreview/AutocompleteTextbox/](https://m-wilczynski.github.io/UnityUIComponents/examples/LivePreview/AutocompleteTextbox/)
+
 ## Sample usage:
 There are always two steps required for setting up this component: 
 * defining source for autocomplete (`IAutocompleteSource<T>`)
