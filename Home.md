@@ -10,4 +10,4 @@ You have two options to use UnityUIComponents in your project:
 
 <br/>
 ## Available components
-* **[Autocomplete Textbox](../Autocomplete-Textbox)** - query any source (defined by yourself) while typing into `InputField` and display results matching input
+* **[Autocomplete Textbox](Autocomplete-Textbox)** - query any source (defined by yourself) while typing into `InputField` and display results matching input
