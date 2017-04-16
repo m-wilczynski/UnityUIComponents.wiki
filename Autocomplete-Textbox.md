@@ -1,15 +1,14 @@
 # Autocomplete Textbox
-<br/>
+
 
 * **[Example](#example)**
 * **[Sample usage](#sample-usage)**
 
-<br/>
-<br/>
+ 
 Similiar to its web equivalents, **Autocomplete Textbox** listens to user input in `InputField` and after short delay (defined by user), queries provided source of `IAutocompleteSource<T>` with input as criteria and prints results out to UI as `AutocompleteResultListElement`.
 Unlike most of built-in Unity3D components, selected item will not only be shown as string in `Text` component but also provided as actual, strongly-typed item of type `T` through `AutocompleteTextboxView.SelectedItem` property.
 
-<br/>
+
 ## Example:
 [![https://gyazo.com/66c4beeae56d77b9e0c4f658d8737167](https://i.gyazo.com/66c4beeae56d77b9e0c4f658d8737167.gif)](https://gyazo.com/66c4beeae56d77b9e0c4f658d8737167)<br/>
 
@@ -20,7 +19,6 @@ There are always two steps required for setting up this component:
 * defining source for autocomplete (`IAutocompleteSource<T>`)
 * defining component itself (`AutocompleteTextboxView<T>`).
 
-<br/>
 **Model:**
 
 Let's think of a situation when we want to query some source of locations, defined as
@@ -35,7 +33,7 @@ public class Location
 
 from a JSON file. Let's name it `cities_testdata.json` and put it in our **Assets\Resources\** folder.
 
-<br/>
+
 **Autocomplete source:**
 
 Now that we have file we want to work with, let's define autocomplete source for querying by creating our implementation of `IAutocompleteSource<T>`:
@@ -72,7 +70,7 @@ public class LocationList
     public Location[] Locations;
 }
 ```
-<br/>
+
 **Autocomplete view:**
 
 Now that we have source to query upon, let's create a component that we will use for autocomplete:
